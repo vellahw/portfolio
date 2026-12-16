@@ -1,7 +1,7 @@
 # 2026 포트폴리오
-🔎 https://iamhanwon.netlify.app/
+ https://iamhanwon.netlify.app/
 
 
 React, TypeScript, Tailwind CSS로 구현한 포트폴리오입니다.
 
-<img width="967" height="707" alt="image" src="https://github.com/user-attachments/assets/f50b220a-09ed-4af4-bf99-30531aada92f" />
+<img width="975" height="591" alt="image" src="https://github.com/user-attachments/assets/30464de2-f4b8-48d7-b188-54d886d78759" />
