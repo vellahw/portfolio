@@ -3,7 +3,7 @@ import { experienceData } from "../../assets/data/Datas";
 import { ArrowLink, PageSection, TagList } from "../shared";
 
 function ExperienceSection() {
-  return <PageSection id="experience" title="커리어" note="2023 — 2026">
+  return <PageSection id="work" title="경력 (총 2년 3개월)" note="2023 — 2026">
     <div className="divide-y divide-neutral-100">
       {experienceData.map((experience) => <Experience key={experience.company} period={experience.period} company={experience.company} role={experience.role}>
         {experience.description && <ExperienceDescription description={experience.description} website={experience.website} />}
@@ -22,7 +22,10 @@ function ExperienceSection() {
 
 function Experience({ period, company, role, children }: { period: string; company: string; role?: string; children?: ReactNode }) {
   return <article className="grid gap-3 py-7 sm:grid-cols-[8.5rem_1fr] sm:gap-6">
-    <div><time className="block pt-1 text-sm tabular-nums text-neutral-500">{period}</time>{role && <p className="mt-1 text-sm text-neutral-500">{role}</p>}</div>
+    <div>
+      <time className="block pt-1 text-sm tabular-nums text-neutral-500">{period}</time>
+      {role && <p className="mt-1 text-sm text-neutral-500 whitespace-pre-line">{role}</p>}
+    </div>
     <div><h3 className="text-2xl font-bold">{company}</h3><div className="mt-5">{children}</div></div>
   </article>;
 }

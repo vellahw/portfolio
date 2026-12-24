@@ -51,33 +51,37 @@ function ProjectsSection() {
 
             {project.sections?.map((section) => (
               <ProjectBlock title={section.title} key={section.title}>
-                <ol className="mt-4 space-y-6 divide-y divide-neutral-100">
-                  {section.items.map((item) => (
+                <ol className="mt-4 space-y-9 divide-y divide-neutral-100">
+                  {section.items.map((item, index) => (
                     <li className="overflow-hidden" key={item.title}>
-                      <div className="flex items-start gap-3">
-                        {/*<span className="pt-0.5 text-base font-semibold  text-neutral-500" aria-hidden="true">*/}
-                        {/*  {String(index + 1).padStart(2, "0")}*/}
-                        {/*</span>*/}
-                        <span className="text-[#CDDC39] text-[12px] pt-1">●</span>
-                        <h5 className="text-[26px] font-bold leading-7 text-neutral-900">{item.title}</h5>
+                      <div>
+                        <div className="flex items-start gap-3">
+                          <span className="text-accent text-[13px] pt-2">●</span>
+                          <h5 className="text-[28px] font-bold leading-9 text-neutral-900">{item.title}</h5>
+                        </div>
+                        {item.summary && (
+                          <p className="relative mt-5 ml-6 w-fit rounded-[22px] bg-[#eff1f4] px-5 py-4 text-base leading-7 break-keep wrap-anywhere whitespace-pre-line text-neutral-600 font-semibold sm:text-xl">
+                            <svg aria-hidden="true" className="absolute top-0 -left-2 fill-[#eff1f4]" width="30" height="22" viewBox="0 0 30 22">
+                              <path d="M0 0C10 3 17 0 30 0L30 5Q15 6 11 22H8C8 12 9 5 0 0Z" />
+                            </svg>
+                            {item.summary}
+                          </p>
+                        )}
                       </div>
-                      <dl className="space-y-5 py-5 text-base leading-7 sm:text-lg sm:leading-8">
-                        <div className="grid gap-1 sm:grid-cols-[2rem_minmax(0,1fr)] sm:gap-4">
-                          <dt className="text-sm font-semibold text-neutral-400 sm:pt-1">문제</dt>
-                          <dd className="text-neutral-900">{item.problem}</dd>
-                        </div>
-                        <div className="grid gap-1 sm:grid-cols-[2rem_minmax(0,1fr)] sm:gap-4">
-                          <dt className="text-sm font-semibold text-neutral-400 sm:pt-1">해결</dt>
-                          <dd className="text-neutral-900">{item.solution}</dd>
-                        </div>
-                        <div className="grid gap-1 sm:grid-cols-[2rem_minmax(0,1fr)] sm:gap-4">
-                          <dt className="text-sm font-semibold text-neutral-400 sm:pt-1">결과</dt>
-                          <dd className="text-neutral-900">{item.result}</dd>
-                        </div>
+                      <dl className="whitespace-pre-line space-y-5 py-5 text-base leading-7 sm:text-lg sm:leading-9" key={item.title}>
+                        {item.details.map((detail, detailIndex) => (
+                          <div className="grid gap-1 sm:grid-cols-[2rem_minmax(0,1fr)] sm:gap-4" key={detailIndex}>
+                            <dt className="text-sm font-semibold text-neutral-400 sm:pt-2">{detail.label}</dt>
+                            <dd className="text-neutral-900">{detail.content}</dd>
+                          </div>
+                        ))}
                       </dl>
-                      {item.thumbSrc &&
-                          <img className="mb-4 block h-auto w-full rounded-md" src={getProjectImage(project.thumbSrc, item.thumbSrc)} alt={`${item.title} 화면`} loading="lazy" />
-                      }
+                      <img
+                        className="mb-4 block h-auto w-full rounded-md"
+                        src={getProjectImage(project.thumbSrc, `detail${index + 1}`)}
+                        alt={`${item.title} 화면`}
+                        loading="lazy"
+                      />
                     </li>
                   ))}
                 </ol>
