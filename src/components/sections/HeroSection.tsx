@@ -16,9 +16,9 @@ function HeroSection() {
     </div>
 
     <div className="relative z-10 space-y-3 font-medium text-[18px] md:text-[20px]">
-      <p>사용자가 고민하지 않아도 자연스럽게 이용할 수 있는 웹을 지향합니다.</p>
+      <p>사용자가 고민하지 않아도 자연스럽게 이용할 수 있는 서비스를 지향합니다.</p>
       <p>주어진 요구사항을 구현하는데 그치지 않고 개선점을 제안합니다. </p>
-      <p>새로운 기술을 직접 구현하며 익히고 어려운 문제는 동료와 소통하며 해결합니다.</p>
+      <p>맡은 역할의 경계를 넘어 프로젝트의 완성도를 고민합니다.</p>
     </div>
 
     <div className="mt-9 flex gap-6 text-md">
