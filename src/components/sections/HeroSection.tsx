@@ -15,7 +15,7 @@ function HeroSection() {
       <img className="pointer-events-none absolute right-0 top-[52px] z-0 w-28 -translate-y-1/2 object-contain sm:w-40 md:top-1/2 md:w-46" src="/hero-illustration.png" alt="캐릭터 일러스트" />
     </div>
 
-    <div className="relative z-10 space-y-3 font-medium text-[18px] md:text-[22px]">
+    <div className="relative z-10 space-y-3 font-medium text-[18px] md:text-[20px]">
       <p>사용자가 고민하지 않아도 자연스럽게 이용할 수 있는 웹을 지향합니다.</p>
       <p>주어진 요구사항을 구현하는데 그치지 않고 개선점을 제안합니다. </p>
       <p>새로운 기술을 직접 구현하며 익히고 어려운 문제는 동료와 소통하며 해결합니다.</p>
