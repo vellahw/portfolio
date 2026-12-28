@@ -32,12 +32,12 @@ function Fact({ period, name, detail }: { period: string; name: string; detail: 
 
   return <li className="grid grid-column-[7rem_1fr] py-4">
     <p className="text-xl font-bold">{name}</p>
+    <time className="pt-1 text-sm tabular-nums text-neutral-500">{period}</time>
     {detail && (
-      <ul className="mt-1 list-disc pl-5 text-md font-normal">
+      <ul className="mt-1 list-disc pl-5 text-[16px] font-normal leading-7">
         {details.map((item) => <li key={item}>{item}</li>)}
       </ul>
     )}
-    <time className="pt-1 text-sm tabular-nums text-neutral-900">{period}</time>
   </li>;
 }
 
