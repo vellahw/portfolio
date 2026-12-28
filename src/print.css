@@ -1,0 +1,64 @@
+@page {
+  size: A4 portrait;
+  margin: 10mm;
+}
+
+html {
+  font-size: 13px;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+#initial-loader, header, .link-arrow-up { display: none !important; }
+main#top { width: 100%; max-width: none; }
+main section, main article { padding-block: 0; }
+section[id] > div:first-child {
+  margin-bottom: 1rem;
+  padding-bottom: .6rem;
+  break-after: avoid;
+}
+
+/* Keep the introduction and project overview on the first sheet. */
+section[aria-labelledby="hero-title"] { margin-bottom: 2rem; }
+section[aria-labelledby="hero-title"] > div:first-child { margin-bottom: 1rem; }
+#hero-title { font-size: 3rem; }
+section[aria-labelledby="hero-title"] img { width: auto; height: 8rem; top: 50%; }
+section[aria-labelledby="hero-title"] p { font-size: 12pt; margin-bottom: .25rem; }
+section[aria-labelledby="hero-title"] > div:last-child { margin-top: .75rem; }
+#projects article > .grid { gap: .4rem; }
+#projects article > .grid img { margin: 1rem auto 0; }
+.project-blocks { margin-top: 1rem; }
+.project-blocks > div:not(:has(ol)) {
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+  margin-bottom: .7rem;
+  break-inside: avoid;
+}
+.project-blocks ul { margin-top: 0; }
+
+/* Each case starts with its title and ends with the matching screenshot. */
+.project-blocks > div:has(ol), .project-case + .project-case, #work {
+  break-before: page;
+}
+.project-blocks ol { margin-top: 1rem; }
+.project-case { overflow: visible; border: 0; margin: 0; }
+.project-case h5 { font-size: 17pt; line-height: 1.4; }
+.project-case p { margin-top: 1rem; padding-block: .8rem; font-size: 12pt; }
+.project-case dl { font-size: 11.5pt; line-height: 1.8; }
+.project-case dl > div { display: grid; grid-template-columns: 2rem 1fr; gap: 1rem; }
+.project-case dt { padding-top: .25rem; color: #525252; }
+.project-case img { margin: 0 auto; }
+
+h3, h4, h5, .project-case > div { break-after: avoid; }
+img, li, #work article, #activity { break-inside: avoid; }
+#work article { padding-block: .6rem; }
+#work article :is(p, li) { font-size: 10pt; line-height: 1.5; }
+#work article :is(div, p, li):not(:last-child) { margin-bottom: .5rem; }
+#work article :is(div, ul) { margin-top: .4rem; }
+#work article li:not(:last-child) { margin-bottom: .2rem; }
+#work article h4 { margin-bottom: .4rem; }
+#activity { margin-top: 1rem; }
+#activity li { padding-block: .4rem; }
+#activity h3 { font-size: 12pt; }
+#activity > div:last-child > div { margin: 0; padding: 0; }
+#activity li li { padding: 0; font-size: 11pt; }

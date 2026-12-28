@@ -32,7 +32,7 @@ function ProjectsSection() {
             {project.des.map((line) => <p key={line}>{line}</p>)}
           </div>
 
-          <div className="ml-0 mt-8 space-y-8">
+          <div className="project-blocks ml-0 mt-8 space-y-8">
             {project.period &&
                 <ProjectBlock title="개발 기간">
                     <p className="text-lg leading-6">{project.period}</p>
@@ -53,7 +53,7 @@ function ProjectsSection() {
               <ProjectBlock title={section.title} key={section.title}>
                 <ol className="mt-4 space-y-9 divide-y divide-neutral-100">
                   {section.items.map((item, index) => (
-                    <li className="overflow-hidden" key={item.title}>
+                    <li className="project-case overflow-hidden" key={item.title}>
                       <div>
                         <div className="flex items-start gap-3">
                           <span className="text-accent text-[13px] pt-2">●</span>
@@ -80,7 +80,7 @@ function ProjectsSection() {
                         className="mb-4 block h-auto w-full rounded-md"
                         src={getProjectImage(project.thumbSrc, `detail${index + 1}`)}
                         alt={`${item.title} 화면`}
-                        loading="lazy"
+                        fetchPriority="low"
                       />
                     </li>
                   ))}

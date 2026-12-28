@@ -182,7 +182,7 @@ export const projectData: Project[] = [
         ],
       },
     ],
-    tech: ["React", "TypeScript", "Java", "Spring Boot", "MySQL", "MyBatis", "Redis", "AWS"],
+    tech: ["React", "TypeScript", "Java", "Spring Boot", "MySQL", "MyBatis", "Redis", "AWS EC2·RDS"],
     href: "https://github.com/vellahw/SADARI",
     liveHref: "https://sadaribooks.com/",
     year: "2026.03 — 2026.10",
@@ -238,7 +238,7 @@ export const experienceData: Experience[] = [
         ],
       },
     ],
-    tech: ["Nuxt.js", "TypeScript", "i18n"],
+    tech: ["Nuxt.js", "Vue 3", "TypeScript"],
   },
   {
     period: "2024.04 — 2026.01",
